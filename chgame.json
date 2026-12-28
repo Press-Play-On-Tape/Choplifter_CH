@@ -1,0 +1,16 @@
+{
+  "id": "choplifter",
+  "title": "CHOPLIFTER",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Sixty-four hostages, three helicopters. Break open the barracks, land among the crowd and fly them home, sixteen at a time, past tanks and jets. A day sortie, a dusk one and a night one.",
+  "genre": "Action",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    { "control": "UP", "action": "Climb (let go to sink and land)" },
+    { "control": "LEFT / RIGHT", "action": "Lean, and so fly, that way" },
+    { "control": "A", "action": "Fire ahead, or drop a bomb when facing front or nose down; start / confirm" },
+    { "control": "B", "action": "Turn round: side, front, other side" },
+    { "control": "START", "action": "Pause (hold 3 s: back to the game menu)" }
+  ]
+}
